@@ -1,5 +1,5 @@
 const defaults={"name": "Viện Dưỡng Lão Thanh Vân", "slogan": "Hệ cao niên – Chơi chill. Giang hồ có bạn, tuổi xanh lại về.", "code": "10160013", "discord": "https://discord.gg/9zJx8efTJk", "bg": "#102d34", "panel": "#183d43", "fg": "#f9edcf", "accent": "#f5d58c", "font": "Georgia", "background": "", "logo": "", "banner": "poster.webp", "notice": "Chào mừng các bằng hữu!", "boss": "Chưa có lịch chính thức. Theo dõi Discord.", "join": "Không tranh top, không drama. Ưu tiên online Discord.", "videos": [{"id": "XOFyBeYAWoA", "title": "Thanh Vân Môn"}], "gallery": [{"url": "recruitment.webp", "title": "Tìm người thân"}]};
-Object.assign(defaults,{hoaDao:true,mayTroi:true,domDom:true,ngong:true,mua:false,nhacNen:true,matDo:55,musicUrl:'music.mp3',volume:35});
+Object.assign(defaults,{hoaDao:true,mayTroi:true,domDom:true,ngong:true,choMeo:true,mua:false,nhacNen:true,matDo:55,musicUrl:'music.mp3',volume:35});
 const $=id=>document.getElementById(id); const key='tv-admin-draft-v2';
 async function load(){try{let r=await fetch('config.json',{cache:'no-store'});if(r.ok)return {...defaults,...await r.json()}}catch{}return structuredClone(defaults)}
 function draft(){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
