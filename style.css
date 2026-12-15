@@ -11,3 +11,15 @@ body:has(#banner){overflow-x:clip} #home #banner{width:100vw;max-width:none;max-
 /* 2.5: independent diagonal passes, no inherited emoji effects */
 .tv-chase-pass{position:absolute;left:0;top:0;display:flex;gap:14px;align-items:center;animation:tvPass 4s linear both}.tv-chase-pass .cat{transform:translateY(-35px)}.tv-chase-pass .tv-leg{animation-duration:.12s}.tv-chase-pass .tv-leg.alt{animation-delay:-.12s}.tv-chase-pass .tv-tail{animation-duration:.2s}.tv-chase-pass.reverse{animation-name:tvReturn}.tv-chase-pass.reverse svg{transform:scaleX(-1)}@keyframes tvPass{from{transform:translate(-220px,100vh)}to{transform:translate(100vw,-140px)}}@keyframes tvReturn{from{transform:translate(100vw,-140px)}to{transform:translate(-220px,100vh)}}
 body:has(#banner) main{overflow:visible}#home #banner{display:block;width:100vw;max-width:none;height:auto;max-height:none;position:relative;left:50%;margin-left:-50vw;margin-right:0;object-fit:contain;border-radius:0}#home #banner[hidden]{display:none}
+
+/* Vietnamese-safe font */
+body,button,input,textarea,select{font-family:Arial,"Segoe UI",sans-serif;letter-spacing:normal}footer{font-family:Arial,"Segoe UI",sans-serif;letter-spacing:normal}
+
+/* 2.6 Vietnamese typography */
+body.public-site{font-family:Lora,Arial,sans-serif;line-height:1.65}
+.public-site h1,.public-site h2,.public-site h3,.public-site #topnav{font-family:Charm,Lora,Arial,sans-serif;line-height:1.45}
+.public-site #topnav{font-size:19px;font-weight:700}
+.public-site #slogan,.public-site footer{font-family:Charmonman,Charm,Arial,sans-serif;font-size:clamp(17px,2vw,22px);line-height:1.85;font-weight:700}
+.public-site button,.public-site .button,.public-site input,.public-site select,.public-site textarea{font-family:Arial,sans-serif}
+body:has(.admin),.admin,.admin input,.admin textarea,.admin select,.admin button,.admin .button{font-family:Arial,sans-serif}
+.public-site .bottom-nav span{font-family:Charm,Arial,sans-serif;font-size:12px}

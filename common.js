@@ -4,4 +4,4 @@ const $=id=>document.getElementById(id); const key='tv-admin-draft-v2';
 async function load(){try{let r=await fetch('config.json',{cache:'no-store'});if(r.ok)return {...defaults,...await r.json()}}catch{}return structuredClone(defaults)}
 function draft(){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
 function safeUrl(s){if(s==='poster.png')s='poster.webp';if(s==='recruitment.png')s='recruitment.webp';try{let u=new URL(s,location.href);return ['https:','http:','file:'].includes(u.protocol)?u.href:''}catch{return ''}}
-function theme(c){for(let k of ['bg','panel','fg','accent'])document.documentElement.style.setProperty('--'+k,c[k]);document.body.style.fontFamily=c.font;document.body.style.backgroundImage=c.background&&safeUrl(c.background)?`linear-gradient(#0007,#0007),url(${JSON.stringify(safeUrl(c.background))})`:''}
+function theme(c){for(let k of ['bg','panel','fg','accent'])document.documentElement.style.setProperty('--'+k,c[k]);document.body.style.backgroundImage=c.background&&safeUrl(c.background)?`linear-gradient(#0007,#0007),url(${JSON.stringify(safeUrl(c.background))})`:''}
