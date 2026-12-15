@@ -1,0 +1,223 @@
+{
+  "name": "Viện Dưỡng Lão Thanh Vân",
+  "slogan": "Hệ cao niên – Chơi chill. Giang hồ có bạn, tuổi xanh lại về.",
+  "code": "10160013",
+  "discord": "https://discord.gg/9zJx8efTJk",
+  "bg": "#102d34",
+  "panel": "#183d43",
+  "fg": "#f9edcf",
+  "accent": "#f5d58c",
+  "font": "Georgia",
+  "background": "",
+  "logo": "",
+  "banner": "poster.png",
+  "notice": "Chào mừng các bằng hữu!",
+  "boss": "Lên đồ, mài kiếm, hít một hơi thật sâu... đủ team là mình vào hiến máu cho Boss!",
+  "join": "Không tranh top, không drama. Ưu tiên online Discord.",
+  "videos": [
+    {
+      "id": "XOFyBeYAWoA",
+      "title": "Thanh Vân Môn"
+    }
+  ],
+  "gallery": [
+    {
+      "url": "recruitment.png",
+      "title": "Tìm người thân"
+    }
+  ],
+  "hoaDao": true,
+  "mayTroi": true,
+  "domDom": true,
+  "ngong": true,
+  "choMeo": true,
+  "mua": false,
+  "nhacNen": true,
+  "matDo": 55,
+  "musicUrl": "https://www.youtube.com/watch?v=AKiTwcOosPI",
+  "volume": 35,
+  "weekly": [
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "21:00 - 23:00",
+        "name": "Phân thắng bại ( Test your skill )",
+        "note": "So tài 2 lần trong Bách Nghiệp",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "21:00 - 23:00",
+        "name": "Phân thắng bại ( Test your skill )",
+        "note": "So tài 2 lần trong Bách Nghiệp",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "21:00 - 23:00",
+        "name": "Phá Quân sát tướng ( Breaking Army )",
+        "note": "Không nhất thiết đánh bại được Boss  ( tuần này Cô Gái Đội Mũ )",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "Không nhất thiết đánh bại được Boss ( tuần này Chủ Quan Tài )",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ],
+    [
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      },
+      {
+        "time": "",
+        "name": "",
+        "note": "",
+        "end": ""
+      }
+    ]
+  ]
+}
